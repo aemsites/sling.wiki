@@ -8,12 +8,16 @@ https://www.sling.com/whatson/sports/nfl/lombardi-sling-tv
 ### "schedule" variant (navy blue):
 https://main--sling--aemsites.aem.page/whatson/sports/baseball/mlb-network-free-preview
 https://www.sling.com/whatson/sports/christmas-sports-live
+https://www.sling.com/whatson/international/cricket/india-cricket-world-cup
+https://www.sling.com/whatson/sports/golf/stream-the-masters-tournament-sling-tv
 
-### "playoffs" variant (cyan):
+### "playoffs" variant (cyan): not all have white in the last column.
 https://main--sling--aemsites.aem.page/whatson/sports/nhl/nhl-stanley-cup-playoffs-schedule-sling
 https://www.sling.com/whatson/sports/college-basketball/stream-womens-sweet-16-live
 https://www.sling.com/whatson/sports/college-basketball/stream-womens-final-four
 https://www.sling.com/whatson/sports/baseball/mlb-opening-day-sling-tv
+https://www.sling.com/whatson/sports/nfl/stream-nfl-thanksgiving-sling-tv
+https://www.sling.com/whatson/sports/nba/arena-of-heroes-preview
 
 ### OTHER tables
 https://www.sling.com/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
