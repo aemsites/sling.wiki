@@ -12,6 +12,7 @@ https://www.sling.com/whatson/international/cricket/india-cricket-world-cup
 https://www.sling.com/whatson/sports/golf/stream-the-masters-tournament-sling-tv
 https://www.sling.com/whatson/sports/soccer/premier-league-stakes-final-games0
 https://www.sling.com/whatson/sports/general-sports/tbt-preview-seth-greenberg
+https://www.sling.com/whatson/international/cricket/icc-world-cup-2023-preview
 
 ### "playoffs" variant (cyan): not all have white in the last column.
 https://main--sling--aemsites.aem.page/whatson/sports/nhl/nhl-stanley-cup-playoffs-schedule-sling
