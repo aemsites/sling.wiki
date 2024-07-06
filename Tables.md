@@ -25,3 +25,4 @@ https://www.sling.com/whatson/sports/nba/arena-of-heroes-preview
 ### OTHER tables
 https://www.sling.com/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
 https://www.sling.com/whatson/international/cricket/how-to-watch-india-vs-usa-live
+https://www.sling.com/whatson/international/cricket/watch-ipl-cricket-live
