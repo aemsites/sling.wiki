@@ -8,4 +8,8 @@ https://www.sling.com/whatson/sports/college-football/stream-bowl-games-live
 
 https://www.sling.com/whatson/sports/nfl/stream-nfl-draft-live
 
+Accordion inside Tabs:
+
+https://www.sling.com/
+
 
