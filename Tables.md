@@ -26,3 +26,23 @@ https://www.sling.com/whatson/sports/nba/arena-of-heroes-preview
 https://www.sling.com/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
 https://www.sling.com/whatson/international/cricket/how-to-watch-india-vs-usa-live
 https://www.sling.com/whatson/international/cricket/watch-ipl-cricket-live
+
+### Full list of sling.com pages with a table, per the import done on 2024-07-30
+
+
+https://www.sling.com/whatson/sports/golf/stream-the-masters-tournament-sling-tv
+https://www.sling.com/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-in-usa
+https://www.sling.com/whatson/international/cricket/t20-cricket-world-cup-rules
+https://www.sling.com/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
+https://www.sling.com/whatson/international/cricket/stream-major-league-cricket
+https://www.sling.com/whatson/sports/general-sports/watch-tour-de-france-live
+https://www.sling.com/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream
+https://www.sling.com/whatson/sports/christmas-sports-live
+https://www.sling.com/whatson/sports/general-sports/stream-formula-1-racing
+https://www.sling.com/whatson/sports/tennis/watch-wimbledon-live
+https://www.sling.com/whatson/sports/nhl/nhl-stanley-cup-playoffs-schedule-sling
+https://www.sling.com/whatson/sports/nhl/stanley-cup-nhl-playoffs-stream
+https://www.sling.com/whatson/sports/nfl/monday-night-football-schedule-sling-tv
+https://www.sling.com/whatson/sports/general-sports/stream-nascar-racing-live
+https://www.sling.com/whatson/sports/baseball/mlb-network-free-preview
+https://www.sling.com/whatson/sports/baseball/watch-little-league-world-series-live
