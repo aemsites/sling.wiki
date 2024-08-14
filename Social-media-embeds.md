@@ -1,4 +1,6 @@
-Other than Youtube...
+The library page is here: https://main--sling--aemsites.aem.page/tools/sidekick/library/library.html?plugin=blocks&path=/library/blocks/embeds&index=0
+
+Here are some page examples other than youtube:
 
 Twitter
 
