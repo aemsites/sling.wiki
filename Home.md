@@ -26,6 +26,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/drama/stream-outlan
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/comedy/stream-dave-season-3
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/aapi-month-sling-tv
 
 
 
