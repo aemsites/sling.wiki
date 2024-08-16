@@ -39,3 +39,5 @@ https://main--sling--aemsites.aem.live/whatson/freestream/free-history-documenta
 
 https://main--sling--aemsites.aem.live/whatson/freestream/black-comedy
 
+https://main--sling--aemsites.aem.live/whatson/freestream/kids-tv-shows
+
