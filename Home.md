@@ -49,6 +49,8 @@ https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watc
 
 https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8 - table
 
+https://main--sling--aemsites.aem.live/whatson/international/cricket/t20-cricket-world-cup-rules - table
+
 https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav
 
 
