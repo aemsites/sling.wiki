@@ -19,6 +19,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/comedy/stream-rick-
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/watch-newsmax-on-sling
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/drama/stream-outlander-season-7
 
 
 
