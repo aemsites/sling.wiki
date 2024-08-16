@@ -41,9 +41,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/music/stream-vma-li
 
 
 
-
-
-## Other issues
+## tables
 
 https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-india-vs-usa-live - table
 
@@ -52,6 +50,18 @@ https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watc
 https://main--sling--aemsites.aem.live/whatson/international/cricket/t20-cricket-world-cup-rules - table
 
 https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-in-usa - table
+
+## no 'most popular' cards
+
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-quantum-leap-raymond-lee
+
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-ark-syfy
+
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/astrid-lilly-save-the-world-interview
+
+
+## Other issues
+
 
 https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav
 
