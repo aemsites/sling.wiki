@@ -22,7 +22,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/comedy/stream-rick-
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/watch-newsmax-on-sling - Fixed
 
-https://main--sling--aemsites.aem.live/whatson/entertainment/drama/stream-outlander-season-7
+https://main--sling--aemsites.aem.live/whatson/entertainment/drama/stream-outlander-season-7 - Fixed
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/comedy/stream-dave-season-3 - Fixed
 
@@ -51,13 +51,13 @@ https://main--sling--aemsites.aem.live/whatson/international/cricket/t20-cricket
 
 https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-in-usa - table
 
-## no 'most popular' cards ( we may need a code issue for this ) - will create one
+## no 'most popular' cards 
 
-https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-quantum-leap-raymond-lee
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-quantum-leap-raymond-lee - Fixed
 
-https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-ark-syfy
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/stream-ark-syfy - Fixed
 
-https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/astrid-lilly-save-the-world-interview
+https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/astrid-lilly-save-the-world-interview - Fixed
 
 
 ## Other issues
@@ -66,7 +66,7 @@ https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/astrid-lilly
 https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav
 
 
-https://main--sling--aemsites.aem.live/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream - check XL photos? ( the images are of same size on live url as well - https://www.sling.com/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream)
+https://main--sling--aemsites.aem.live/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream - check XL photos? ( the images are of same size on live url as well - https://www.sling.com/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream) - Will not fix
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/kennedy-special - twitter embed missing - Fixed
 
