@@ -2,7 +2,7 @@ The library page is here: https://main--sling--aemsites.aem.page/tools/sidekick/
 
 Here are some page examples other than youtube:
 
-Twitter
+## Twitter
 
 https://main--sling--aemsites.aem.page/whatson/sports/combat-sports/stream-bkfc-48-live 
 (live page at https://www.sling.com/whatson/sports/combat-sports/stream-bkfc-48-live)
@@ -10,7 +10,7 @@ https://main--sling--aemsites.aem.page/whatson/sports/combat-sports/stream-bkfc-
 https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/kennedy-special
 
 
-Facebook
+## Facebook
 
 https://main--sling--aemsites.aem.page/whatson/sports/wrestling/stream-aew-revolution-live 
 (live page at https://www.sling.com/whatson/sports/wrestling/stream-aew-revolution-live)
@@ -30,6 +30,9 @@ https://www.sling.com/whatson/sports/general-sports/tbt-preview-seth-greenberg
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/home-and-food/stream-ciao-house-live
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/reality/real-housewives-new-jersey-cast
 
-watch.sling.com
+
+## watch.sling.com
+
 https://main--sling--aemsites.aem.live/whatson/freestream/free-history-documentaries-war-movies
