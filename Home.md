@@ -7,6 +7,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/action/watch-shogun
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/reality/real-housewives-dubai-cast
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/action/watch-shogun-live
 
 
 ## Buttons
