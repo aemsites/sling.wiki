@@ -39,13 +39,15 @@ https://main--sling--aemsites.aem.live/whatson/sports/nhl/stanley-cup-nhl-playof
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/music/stream-vma-live
 
-https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
+
 
 
 
 ## Other issues
 
-https://main--sling--aemsites.aem.live/whatson/sports/golf/stream-pga-golf-live - table
+https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-india-vs-usa-live - table
+
+https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8 - table
 
 https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav
 
