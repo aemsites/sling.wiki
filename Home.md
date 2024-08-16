@@ -39,6 +39,8 @@ https://main--sling--aemsites.aem.live/whatson/sports/nhl/stanley-cup-nhl-playof
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/music/stream-vma-live
 
+https://main--sling--aemsites.aem.live/whatson/international/cricket/how-to-watch-t20-cricket-world-cup-super-8
+
 
 
 ## Other issues
