@@ -41,3 +41,9 @@ https://main--sling--aemsites.aem.live/whatson/freestream/black-comedy
 
 https://main--sling--aemsites.aem.live/whatson/freestream/kids-tv-shows
 
+https://main--sling--aemsites.aem.live/whatson/freestream/reality
+
+https://main--sling--aemsites.aem.live/whatson/freestream/free-history-documentaries-war-movies
+
+https://main--sling--aemsites.aem.live/whatson/freestream/americas-dumbest-criminals
+
