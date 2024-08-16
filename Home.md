@@ -63,7 +63,7 @@ https://main--sling--aemsites.aem.page/whatson/entertainment/sci-fi/astrid-lilly
 ## Other issues
 
 
-https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav
+https://main--sling--aemsites.aem.live/whatson/sports/general-sports/live-sports-schedules-sling-tv - anchor nav - FIXED
 
 
 https://main--sling--aemsites.aem.live/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream - check XL photos? ( the images are of same size on live url as well - https://www.sling.com/whatson/sports/general-sports/srx-superstar-racing-experience-espn-sling-tv-how-to-stream) - Will not fix
