@@ -1,11 +1,16 @@
 Welcome to the sling wiki!
 I am using this wiki as a place to put pages for specific QA.
 
-QA stuff 2024-08-16T11:37:32-04:00
+# QA stuff 2024-08-16T11:37:32-04:00
+## Buttons
 
 https://main--sling--aemsites.aem.live/whatson/sports/golf/stream-the-masters-tournament-sling-tv - button
 
 https://main--sling--aemsites.aem.live/whatson/sports/ultimate-guide-streaming-basketball-sling-tv - button
+
+https://main--sling--aemsites.aem.live/whatson/sports/nhl/stanley-cup-nhl-playoffs-stream
+
+## Other issues
 
 https://main--sling--aemsites.aem.live/whatson/sports/golf/stream-pga-golf-live - table
 
