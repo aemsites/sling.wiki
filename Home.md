@@ -17,6 +17,7 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/action/stream-1883-
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/comedy/stream-rick-morty-adult-swim
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/watch-newsmax-on-sling
 
 
 
