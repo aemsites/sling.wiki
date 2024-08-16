@@ -7,6 +7,9 @@ Twitter
 https://main--sling--aemsites.aem.page/whatson/sports/combat-sports/stream-bkfc-48-live 
 (live page at https://www.sling.com/whatson/sports/combat-sports/stream-bkfc-48-live)
 
+https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/kennedy-special
+
+
 Facebook
 
 https://main--sling--aemsites.aem.page/whatson/sports/wrestling/stream-aew-revolution-live 
