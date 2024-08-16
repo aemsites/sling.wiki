@@ -10,6 +10,8 @@ https://main--sling--aemsites.aem.live/whatson/sports/ultimate-guide-streaming-b
 
 https://main--sling--aemsites.aem.live/whatson/sports/nhl/stanley-cup-nhl-playoffs-stream
 
+https://main--sling--aemsites.aem.live/whatson/sports/nhl/nhl-stanley-cup-playoffs-schedule-sling
+
 ## Other issues
 
 https://main--sling--aemsites.aem.live/whatson/sports/golf/stream-pga-golf-live - table
