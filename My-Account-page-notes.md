@@ -11,6 +11,9 @@ Use the Apollo browser extension to see all the GraghQL call being done -- becau
 account status is for use subsrciption account
 ![image](https://github.com/user-attachments/assets/d6f1b496-649d-491f-af7a-b232f097a7f8)
 
+You can see User ID here too
+![image](https://github.com/user-attachments/assets/e64dc73c-4fe6-4cdf-96e5-6ebce7380ad7)
+
 
 
 See issue #218 "My Account Page" issue with a video of how they log in.
