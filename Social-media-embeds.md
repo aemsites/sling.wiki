@@ -24,7 +24,7 @@ https://main--sling--aemsites.aem.page/whatson/sports/college-football/rece-davi
 
 https://www.sling.com/whatson/sports/college-football/noah-eagle-interview
 
-https://www.sling.com/whatson/sports/nba/doris-burke-interview
+https://www.sling.com/whatson/sports/nba/doris-burke-interview - fixed 2024-10-05T09:05:27-04:00
 
 https://www.sling.com/whatson/sports/general-sports/tbt-preview-seth-greenberg
 
