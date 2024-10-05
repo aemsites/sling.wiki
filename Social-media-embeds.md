@@ -5,7 +5,7 @@ Here are some page examples other than youtube:
 ## Twitter
 
 https://main--sling--aemsites.aem.page/whatson/sports/combat-sports/stream-bkfc-48-live 
-(live page at https://www.sling.com/whatson/sports/combat-sports/stream-bkfc-48-live)
+(live page at https://www.sling.com/whatson/sports/combat-sports/stream-bkfc-48-live) - fixed 2024-10-05T11:16:16-04:00
 
 https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-news/kennedy-special
 
