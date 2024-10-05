@@ -12,25 +12,27 @@ https://main--sling--aemsites.aem.live/whatson/entertainment/documentary-and-new
 
 ## Facebook
 
-https://main--sling--aemsites.aem.page/whatson/sports/wrestling/stream-aew-revolution-live 
+https://main--sling--aemsites.aem.page/whatson/sports/wrestling/stream-aew-revolution-live - fixed 2024-10-05T09:29:44-04:00
 (live page at https://www.sling.com/whatson/sports/wrestling/stream-aew-revolution-live)
 
-https://main--sling--aemsites.aem.live/whatson/entertainment/action/stream-1883-new-episodes
+https://main--sling--aemsites.aem.live/whatson/entertainment/action/stream-1883-new-episodes - fixed 2024-10-05T09:31:04-04:00
 
-https://main--sling--aemsites.aem.live/whatson/entertainment/reality/vanderpump-rules-season-11
+https://main--sling--aemsites.aem.live/whatson/entertainment/reality/vanderpump-rules-season-11 - fixed 2024-10-05T09:28:02-04:00
 
-https://main--sling--aemsites.aem.page/whatson/sports/college-football/rece-davis-college-gameday-interview
+https://main--sling--aemsites.aem.page/whatson/sports/college-football/rece-davis-college-gameday-interview - fixed 2024-10-05T09:32:12-04:00
 (https://www.sling.com/whatson/sports/college-football/rece-davis-college-gameday-interview)
 
 https://www.sling.com/whatson/sports/college-football/noah-eagle-interview
+https://main--sling--aemsites.aem.live/whatson/sports/college-football/noah-eagle-interview - fixed 2024-10-05T09:33:54-04:00
 
 https://www.sling.com/whatson/sports/nba/doris-burke-interview - fixed 2024-10-05T09:05:27-04:00
 
 https://www.sling.com/whatson/sports/general-sports/tbt-preview-seth-greenberg
+https://main--sling--aemsites.aem.live/whatson/sports/general-sports/tbt-preview-seth-greenberg - fixed 2024-10-05T09:35:50-04:00
 
-https://main--sling--aemsites.aem.live/whatson/entertainment/home-and-food/stream-ciao-house-live
+https://main--sling--aemsites.aem.live/whatson/entertainment/home-and-food/stream-ciao-house-live - fixed 2024-10-05T09:44:07-04:00
 
-https://main--sling--aemsites.aem.live/whatson/entertainment/reality/real-housewives-new-jersey-cast
+https://main--sling--aemsites.aem.live/whatson/entertainment/reality/real-housewives-new-jersey-cast - fixed 2024-10-05T09:46:48-04:00
 
 
 ## watch.sling.com
